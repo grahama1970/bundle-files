@@ -1,0 +1,30 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Editor cruft
+.DS_Store
+.idea/
+.vscode/
+
+# uv build caches
+.pytest_cache/
+.uv/
+
+# Bundler outputs
+bundle.md
+bundles/
+.artifacts/
