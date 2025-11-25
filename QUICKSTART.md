@@ -88,6 +88,29 @@ EOF
 
 Result: `review_bundle.md` containing all requested files, git-aware, ready to paste into ChatGPT/SciLLM/Copilot. Add `--files-report` or `--token-model gpt-4o` for token/size info; use `--chunk-max-lines` if it gets very large.
 
+## Use in another project (as a dependency)
+
+Add to your `pyproject.toml` via a direct URL:
+```toml
+[project.dependencies]
+bundle-files = { url = "git+https://github.com/grahama1970/bundle-files.git" }
+```
+
+Or as a local path while developing both repos:
+```toml
+[project.dependencies]
+bundle-files = { url = "file:///home/graham/workspace/experiments/utils/bundle-files" }
+```
+
+With `uv`:
+```bash
+uv add "bundle-files @ git+https://github.com/grahama1970/bundle-files.git"
+# or
+uv add "bundle-files @ file:///home/graham/workspace/experiments/utils/bundle-files"
+```
+
+After adding, run `uv sync` in the consuming project. If you want model-accurate token counts, also add `tiktoken` as an optional dependency.
+
 ## CLI help (excerpt)
 
 ```
